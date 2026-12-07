@@ -1,40 +1,40 @@
-# Тривога поруч — циферблаты Wear OS
+# Тривога поруч / Tryvoha Poruch — Wear OS
 
-<!-- download-and-share -->
-Tryvoha Poruch: Emerald Vault, Obsidian Prism and Sapphire Flow watch faces for Wear OS 6, built with Watch Face Format 4.
+Emerald Vault, Obsidian Prism and Sapphire Flow watch faces for Wear OS 6, using Watch Face Format 4. **[English](README.en.md)**
 
-### Скачать и установить
+## Завантаження
 
-- **[EmeraldVaultWatchFace-1.3.0.apk](https://github.com/Alex-bc21/tryvoha-watchfaces/releases/download/v1.3.0/EmeraldVaultWatchFace-1.3.0.apk)**
-- **[ObsidianPrismWatchFace-1.2.0.apk](https://github.com/Alex-bc21/tryvoha-watchfaces/releases/download/v1.3.0/ObsidianPrismWatchFace-1.2.0.apk)**
-- **[SapphireFlowWatchFace-1.2.0.apk](https://github.com/Alex-bc21/tryvoha-watchfaces/releases/download/v1.3.0/SapphireFlowWatchFace-1.2.0.apk)**
+- [EmeraldVaultWatchFace-1.3.0.apk](https://github.com/Alex-bc21/tryvoha-watchfaces/releases/download/v1.3.0/EmeraldVaultWatchFace-1.3.0.apk)
+- [ObsidianPrismWatchFace-1.2.0.apk](https://github.com/Alex-bc21/tryvoha-watchfaces/releases/download/v1.3.0/ObsidianPrismWatchFace-1.2.0.apk)
+- [SapphireFlowWatchFace-1.2.0.apk](https://github.com/Alex-bc21/tryvoha-watchfaces/releases/download/v1.3.0/SapphireFlowWatchFace-1.2.0.apk)
+- [WatchFaces-1.3.0-source.zip](https://github.com/Alex-bc21/tryvoha-watchfaces/releases/download/v1.3.0/WatchFaces-1.3.0-source.zip)
 
-[Полные исходники](https://github.com/Alex-bc21/tryvoha-watchfaces/releases/download/v1.3.0/WatchFaces-1.3.0-source.zip) · [Все версии и контрольные суммы](https://github.com/Alex-bc21/tryvoha-watchfaces/releases)
+[SHA-256](https://github.com/Alex-bc21/tryvoha-watchfaces/releases/download/v1.3.0/SHA256SUMS.txt) · [Усі випуски](https://github.com/Alex-bc21/tryvoha-watchfaces/releases)
 
-APK предназначены для часов Wear OS 6, не для телефона. Способ установки и отдельный поставщик статуса тревоги описаны ниже.
+Поділитися: [сторінка проєкту](https://github.com/Alex-bc21/tryvoha-watchfaces). [Повідомити про помилку](https://github.com/Alex-bc21/tryvoha-watchfaces/issues). Обліковий запис GitHub для публічних завантажень не потрібний.
 
-Это предварительные версии для ознакомления и тестирования. Для скачивания публичных файлов регистрация на GitHub не нужна.
+**Wear OS 6 / API 36. Архівна попередня добірка. APK призначені для годинника, не телефона.**
 
-**Поделиться:** отправьте [ссылку на этот проект](https://github.com/Alex-bc21/tryvoha-watchfaces) — здесь будут актуальное описание и ссылки на версии. [Сообщить об ошибке](https://github.com/Alex-bc21/tryvoha-watchfaces/issues).
-<!-- /download-and-share -->
+## Циферблати
 
-Три циферблата с разными оформлением и пакетами:
+| Назва | Версія | Пакет |
+|---|---|---|
+| Emerald Vault | 1.3.0 | com.emeraldvault.watchface |
+| Obsidian Prism | 1.2.0 | com.obsidianprism.watchface |
+| Sapphire Flow | 1.2.0 | com.sapphireflow.watchface |
 
-- Emerald Vault 1.3.0 — com.emeraldvault.watchface.
-- Obsidian Prism 1.2.0 — com.obsidianprism.watchface.
-- Sapphire Flow 1.2.0 — com.sapphireflow.watchface.
+Відновлені версії вересня 2026 року. Пізніша підготовлена Play-збірка 1.4.0 сюди не входить. Усі три циферблати можна встановити незалежно.
 
-[Скачать все APK и исходники](https://github.com/Alex-bc21/tryvoha-watchfaces/releases/tag/v1.3.0).
+Для індикатора тривоги потрібен окремий постачальник `com.sasha.tryvohaporuch/.complication.AlarmComplicationService`. **Його APK у цьому випуску немає**; вихідний модуль wear є в [проєкті віджета](https://github.com/Alex-bc21/tryvoha-poruch-android). Сам циферблат не створює службу отримання статусу. Індикатор не замінює офіційного оповіщення.
 
-Предварительная архивная подборка: Watch Face Format 4, **Wear OS 6 / API 36**. Эти APK предназначены для часов, а не телефона. Это восстановленные версии сентября 2026 года; более поздняя подготовленная Play-сборка 1.4.0 в подборку не входит.
+## Встановлення та складання
 
-Для точки тревоги на часах нужен отдельный поставщик `com.sasha.tryvohaporuch/.complication.AlarmComplicationService`. Его APK не включён. Исходники поставщика находятся в модуле wear [проекта виджета](https://github.com/Alex-bc21/tryvoha-poruch-android). Установка только циферблата не создаёт службу получения статуса тревоги. Индикатор не заменяет официальное оповещение.
+На підключеному годиннику виконайте `adb install -r EmeraldVaultWatchFace-1.3.0.apk`, потім оберіть циферблат у налаштуваннях. Для інших варіантів використовуйте відповідний APK. Оновлення поверх наявної копії потребує того самого пакета й підпису.
 
-## Сборка и установка
+`WatchFaces-1.3.0-source.zip` містить три проєкти, графіку та ліцензії шрифтів. Потрібні Android SDK Platform 36, Build Tools 36.0.0, JDK та Bash. Задайте ANDROID_SDK_ROOT і виконайте `bash build-all-apks.sh`. Скрипт створить локальний ключ, оригінального ключа в архіві немає. Інший підпис не дозволяє оновити оригінальну установку поверх.
 
-`WatchFaces-1.3.0-source.zip` содержит все три проекта, графику и лицензии шрифтов. Нужны Android SDK Platform 36, Build Tools 36.0.0, JDK и Bash. Задайте ANDROID_SDK_ROOT и выполните `bash build-all-apks.sh`. Оригинальный ключ не включён: скрипт создаст ваш локальный ключ. APK с иной подписью не обновит оригинальный поверх установленного.
+## Перевірки та обмеження
 
-На подключённых часах: `adb install -r EmeraldVaultWatchFace-1.3.0.apk`, затем выберите циферблат в настройках часов. Можно установить все три независимо.
+Перевірено підписи оригінальних APK, версії, цілісність ZIP і компіляцію ресурсів кожного проєкту. Анімації, AOD та статуси на фізичному годиннику в цьому публікаційному прогоні не перевірялися.
 
-Проверены подписи оригинальных APK, версии, ZIP и компиляция ресурсов каждого проекта. Работа анимаций, AOD и статусов на физических часах при этой публикации не проверялась. [Руководство](USER-GUIDE.md), [данные](PRIVACY.md), [проверка](VERIFICATION.md). Лицензии шрифтов сохранены в docs внутри проекта.
-
+Історичні [посібник](USER-GUIDE.md), [дані](PRIVACY.md), [перевірки](VERIFICATION.md) поки російською. Ліцензії шрифтів збережено в docs проєкту. Окремої ліцензії для авторського коду ще не обрано.
